@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+.parent {
+  min-height: 100vh;
+  background-color: rgb(235, 233, 233);
+  padding: 30px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .parent {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .parent {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card-container {
+  border-radius: 20px;
+  text-align: left;
+  width: 100%;              /* fill grid cell */
+  background-color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid transparent;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Top section */
+.card-container .top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.top img {
+  border-radius: 50%;
+  height: 55px;
+  width: 55px;
+  background-color: white;
+  border: 1px solid transparent;
+}
+
+.top button {
+  display: flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: 5px;
+  border: 1px solid #dada;
+  font-size: 14px;
+  gap: 3px;
+  background-color: transparent;
+  cursor: pointer;
+  color: #b1b1b1;
+}
+
+.top button:hover {
+  background-color: #dada;
+  color: black;
+}
+
+.save.active {
+  background-color: black;
+  color: white;
+}
+
+/* Center section */
+.center h2 {
+  font-size: 1.5rem;   /* scales better */
+  font-weight: bold;
+  color: black;
+}
+
+.center h3 {
+  font-size: 1rem;
+  color: black;
+}
+
+.center h4 {
+  font-size: 0.9rem;
+  color: black;
+  background-color: rgb(242, 240, 240);
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 8px;
+  margin: 0 5px;
+}
+
+/* Bottom section */
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid #b1b1b1;
+  padding-top: 20px;
+}
+
+.apply {
+  background-color: black;
+  color: white;
+  font-size: 1rem;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.apply:hover {
+  background-color: pink;
+  color: black;
+}
+
+.apply.applied {
+  background-color: red;
+  color: black;
+}
